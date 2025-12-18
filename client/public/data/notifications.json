@@ -1,0 +1,38 @@
+[
+  {
+    "userId": "approver-1",
+    "documentId": "doc-1765867882459",
+    "message": "New document \"demo\" (s-102) is ready for your approval",
+    "type": "new_document",
+    "id": "notif-1765867882700-0.5160292049836797",
+    "isRead": false,
+    "createdAt": "2025-12-16T06:51:22.700Z"
+  },
+  {
+    "userId": "issuer-1",
+    "documentId": "doc-1765867882459",
+    "message": "Document \"demo\" (s-102) has been approved by Sarah Johnson. Remarks: \"ys\"",
+    "type": "approved_document",
+    "id": "notif-1765867968984-0.4436382214456134",
+    "isRead": false,
+    "createdAt": "2025-12-16T06:52:48.984Z"
+  },
+  {
+    "userId": "creator-1",
+    "documentId": "doc-1765867882459",
+    "message": "Your document \"demo\" (s-102) has been approved by Sarah Johnson",
+    "type": "document_status_update",
+    "id": "notif-1765867968999-0.813226359736033",
+    "isRead": false,
+    "createdAt": "2025-12-16T06:52:48.999Z"
+  },
+  {
+    "userId": "approver-1",
+    "documentId": "doc-1765868885381",
+    "message": "New document \"Neelikon  test\" (s-103) is ready for your approval",
+    "type": "new_document",
+    "id": "notif-1765868885464-0.545519782519708",
+    "isRead": false,
+    "createdAt": "2025-12-16T07:08:05.464Z"
+  }
+]
